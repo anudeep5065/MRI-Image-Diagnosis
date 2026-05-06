@@ -1,0 +1,134 @@
+{
+  "Pneumonia": {
+    "description": "Pneumonia is an infection causing inflammation in the air sacs (alveoli) of one or both lungs.",
+    "model_config": {
+      "path": "models/pneumonia_model.keras",
+      "size": [150, 150]
+    },
+    "labels": ["Normal", "Pneumonia"],
+    "details": {
+      "Normal": {
+        "info": "The chest X-ray analysis suggests the lungs appear clear.",
+        "symptoms": [], "causes": [], "treatment_overview": "None indicated.", "diagnosis_methods": [], "prevention": []
+      },
+      "Pneumonia": {
+        "info": "The chest X-ray analysis indicates features consistent with pneumonia.",
+        "symptoms": ["Cough", "Fever", "Shortness of breath"],
+        "causes": ["Bacteria", "Viruses", "Fungi"],
+        "treatment_overview": "Consult a doctor for antibiotics or antivirals.",
+        "diagnosis_methods": ["X-ray", "Blood tests"],
+        "prevention": ["Vaccination", "Hygiene"]
+      }
+    }
+  },
+  "Brain Tumor": {
+    "description": "A brain tumor is an abnormal growth of cells within the brain.",
+    "model_config": {
+      "path": "models/brain_tumor_model.keras",
+      "size": [128, 128]
+    },
+    "labels": ["Healthy", "Tumor Detected"],
+    "details": {
+      "Healthy": {
+        "info": "The MRI scan analysis does not show clear radiological signs of a tumor.",
+        "symptoms": [], "causes": [], "treatment_overview": "None", "diagnosis_methods": [], "prevention": []
+      },
+      "Tumor Detected": {
+        "info": "Analysis suggests features consistent with a brain tumor (Glioma, Meningioma, or Pituitary).",
+        "symptoms": ["Headaches", "Seizures", "Vision problems"],
+        "causes": ["Genetic factors", "Radiation therapy"],
+        "treatment_overview": "Requires specialized care (Surgery/Radiation).",
+        "diagnosis_methods": ["MRI scan", "Biopsy"],
+        "prevention": ["Not preventable"]
+      }
+    }
+  },
+  "Malaria": {
+    "description": "Malaria is a disease caused by parasites transmitted via infected mosquito bites.",
+    "model_config": {
+      "path": "models/malaria_model.keras",
+      "size": [128, 128]
+    },
+    "labels": ["Uninfected", "Parasitized"],
+    "details": {
+      "Uninfected": {
+        "info": "The blood cell image suggests no visible malaria parasites.",
+        "symptoms": [], "causes": [], "treatment_overview": "None", "diagnosis_methods": [], "prevention": []
+      },
+      "Parasitized": {
+        "info": "Analysis shows features consistent with the presence of malaria parasites.",
+        "symptoms": ["Chills", "Fever", "Sweating"],
+        "causes": ["Plasmodium parasites"],
+        "treatment_overview": "Immediate medical attention required for antimalarials.",
+        "diagnosis_methods": ["Microscopy", "Rapid Diagnostic Tests"],
+        "prevention": ["Nets", "Repellent"]
+      }
+    }
+  },
+  "Tuberculosis": {
+    "description": "TB is an infectious disease typically affecting the lungs.",
+    "model_config": {
+      "path": "models/tb_model.keras",
+      "size": [128, 128]
+    },
+    "labels": ["Normal", "Tuberculosis"],
+    "details": {
+      "Normal": {
+        "info": "The chest X-ray analysis suggests the lungs appear clear.",
+        "symptoms": [], "causes": [], "treatment_overview": "None", "diagnosis_methods": [], "prevention": []
+      },
+      "Tuberculosis": {
+        "info": "The chest X-ray analysis shows features consistent with pulmonary tuberculosis.",
+        "symptoms": ["Persistent cough", "Chest pain", "Night sweats"],
+        "causes": ["Mycobacterium tuberculosis"],
+        "treatment_overview": "Antibiotics for 6-9 months. Consult a doctor.",
+        "diagnosis_methods": ["Chest X-ray", "Sputum test"],
+        "prevention": ["BCG vaccine"]
+      }
+    }
+  },
+  "Dental": {
+    "description": "Dental images help detect cavities, impacted teeth, and implants.",
+    "model_config": {
+      "path": "models/dental_cavity_detector.keras",
+      "size": [128, 128]
+    },
+    "labels": ["Healthy", "Issue Detected"],
+    "details": {
+      "Healthy": {
+        "info": "No visible dental issues detected.",
+        "symptoms": [], "causes": [], "treatment_overview": "Routine hygiene.", "diagnosis_methods": [], "prevention": []
+      },
+      "Issue Detected": {
+        "info": "Potential cavity, impacted tooth, or implant identified.",
+        "symptoms": ["Toothache", "Sensitivity", "Swelling"],
+        "causes": ["Bacteria", "Poor hygiene"],
+        "treatment_overview": "Consult a dentist for fillings or extraction.",
+        "diagnosis_methods": ["Visual exam", "X-ray"],
+        "prevention": ["Brushing", "Flossing"]
+      }
+    }
+  },
+  "Diabetic Retinopathy": {
+    "description": "Eye complication of diabetes involving retinal blood vessels.",
+    "model_config": {
+      "path": "models/diabetic_retinopathy_model.keras",
+      "size": [224, 224]
+    },
+    "labels": ["No DR", "DR Present"],
+    "details": {
+      "No DR": {
+        "info": "No visible signs of diabetic retinopathy detected.",
+        "symptoms": [], "causes": [], "treatment_overview": "Diabetes control.", "diagnosis_methods": [], "prevention": []
+      },
+      "DR Present": {
+        "info": "Signs consistent with diabetic retinopathy detected.",
+        "symptoms": ["Blurred vision", "Floaters"],
+        "causes": ["High blood sugar"],
+        "treatment_overview": "Consult an ophthalmologist for laser or injections.",
+        "diagnosis_methods": ["Eye exam", "OCT scan"],
+        "prevention": ["Strict blood sugar management"]
+      }
+    }
+  }
+}
